@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Candidate Video Assessment</title>
+    <title>Video Assessment</title>
     <!-- Tailwind CSS for styling -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -26,7 +26,8 @@
         <!-- Header -->
         <header class="text-center mb-6">
             <img src="https://images.miraclesoft.com/miracle-logo-dark.svg" alt="Company logo" width="150" height="75" loading="lazy" style="display: block; margin: 0 auto; background-color: white;">
-            <h1 class="text-2xl font-bold text-white mb-2">Video Assessment</h1>
+            <br>
+            <h1 class="text-2xl font-bold text-white mb-2">Soft Skills Video Assessment</h1>
             <p class="text-slate-400 text-sm">Please record your response on the topic below. You have up to 2 minutes.</p>
         </header>
 
@@ -34,7 +35,7 @@
         <div class="w-full bg-slate-700/50 border border-slate-600 rounded-xl p-4 mb-6">
             <h2 class="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-1">Assessment Topic:</h2>
             <p class="text-base text-slate-200 font-medium">
-                "Describe a complex project you led or contributed to, the challenges faced, and how you ensured its successful delivery."
+                "Speak about your favourite object/color or a memorable moment in your life."
             </p>
         </div>
 
@@ -103,13 +104,13 @@
                 </button>
 
                 <!-- WorkDrive Upload Link -->
-                <!-- REPLACE 'YOUR_ZOHO_WORKDRIVE_FOLDER_URL' WITH YOUR ACTUAL WORKDRIVE UPLOAD URL -->
+                <!-- REPLACE 'YOUR_ZOHO_WORKDRIVE_FOLDER_URL' WITH YOUR ACTUAL UPLOAD Links Sheet URL -->
                 <a id="workdriveLink" 
-                   href="https://workdrive.zohoexternal.in/external/6c5ec6cd5a414efdd71d5bf3e420d74aa8ead7d799099cff0dec0e149e3d45d4" 
+                   href="https://sheet.zohopublic.in/sheet/publishedsheet/22ecb7eb79c596b1680a9f5285bd3a7eb97ae3e53b9db001c75316611b53945a?type=grid" 
                    target="_blank" 
                    rel="noopener noreferrer" 
                    class="flex-1 bg-blue-600 hover:bg-blue-500 text-white py-3 px-4 rounded-xl font-semibold transition-all flex items-center justify-center gap-2 text-center">
-                    <span>2. Upload to WorkDrive</span>
+                    <span>2. Access Upload Page Links</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
             </div>
@@ -275,7 +276,7 @@
 
             const fileExtension = mimeTypeUsed.includes('mp4') ? 'mp4' : 'webm';
             const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
-            const filename = `Candidate_Assessment_${timestamp}.${fileExtension}`;
+            const filename = `Video_Assessment_${timestamp}.${fileExtension}`;
 
             const a = document.createElement('a');
             a.style.display = 'none';
